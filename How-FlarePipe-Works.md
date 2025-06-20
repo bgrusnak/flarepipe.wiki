@@ -1,5 +1,3 @@
-# How FlarePipe Works
-
 Understanding FlarePipe's architecture will help you use it more effectively and troubleshoot issues when they arise.
 
 ## Overview
