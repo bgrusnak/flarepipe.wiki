@@ -1,5 +1,3 @@
-# Installation Guide
-
 This comprehensive guide covers installing both the FlarePipe server and client components.
 
 ## Overview
