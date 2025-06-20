@@ -2,7 +2,7 @@
 <p>FlarePipe is a high-performance HTTP tunnel service built on Cloudflare Workers. It allows you to securely expose your local development servers to the internet through Cloudflare's global edge network.</p>
 <h2>📚 Documentation</h2>
 <ul>
-<li><strong><a href="./getting-started">Getting Started</a></strong> - Set up FlarePipe in minutes</li>
+<li><strong><a href="./Getting-Started-with-FlarePipe">Getting Started</a></strong> - Set up FlarePipe in minutes</li>
 <li><strong><a href="./installation">Installation Guide</a></strong> - Deploy server and install client</li>
 <li><strong><a href="./configuration">Configuration</a></strong> - Complete configuration reference</li>
 <li><strong><a href="./troubleshooting">Troubleshooting</a></strong> - Common issues and solutions</li>
@@ -39,7 +39,7 @@ File uploads | ✅ 10MB | ✅ Yes | ⚠️ Limited
 <hr>
 <p><strong>Next Steps:</strong></p>
 <ul>
-<li>New to FlarePipe? Start with <a href="./getting-started">Getting Started</a></li>
+<li>New to FlarePipe? Start with <a href="./Getting-Started-with-FlarePipe">Getting Started</a></li>
 <li>Ready to deploy? Check out <a href="./installation">Installation Guide</a></li>
 <li>Need help? Visit <a href="./troubleshooting">Troubleshooting</a></li>
 </ul></body></html>
