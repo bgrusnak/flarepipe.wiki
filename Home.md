@@ -6,30 +6,9 @@
 <li><strong><a href="./installation">Installation Guide</a></strong> - Deploy server and install client</li>
 <li><strong><a href="./configuration">Configuration</a></strong> - Complete configuration reference</li>
 <li><strong><a href="./troubleshooting">Troubleshooting</a></strong> - Common issues and solutions</li>
-<li><a href="./cli-reference">CLI Reference</a></li>
+<li><strong><a href="./cli-reference">CLI Reference</a><strong></li>
+<li><strong><a href="./config-file-format">Configuration File Format</a><strong></li>
  
- 
-<li><a href="./config-file-format">Configuration File Format</a></li>
-<li><a href="./error-codes">Error Codes</a></li>
-<li><a href="./architecture">Architecture</a></li>
-</ul>
-<h3>Troubleshooting</h3>
-<ul>
-<li><a href="./common-issues">Common Issues</a></li>
-<li><a href="./connection-problems">Connection Problems</a></li>
-<li><a href="./performance-issues">Performance Issues</a></li>
-<li><a href="./auth-issues">Authentication Issues</a></li>
-<li><a href="./debug-mode">Debug Mode</a></li>
-</ul>
-<h2>🎯 Use Cases</h2>
-<p>FlarePipe is perfect for:</p>
-<ul>
-<li><strong>Local Development</strong> - Test webhooks, APIs, and web apps from anywhere</li>
-<li><strong>Team Collaboration</strong> - Share development servers with teammates</li>
-<li><strong>Microservices</strong> - Expose multiple services through different paths</li>
-<li><strong>API Testing</strong> - Test external integrations and webhooks</li>
-<li><strong>IoT &amp; Edge</strong> - Connect devices behind firewalls to the internet</li>
-</ul>
 <h2>🌟 Key Features</h2>
 <p>✨ <strong>Global Edge Network</strong> - Deployed to 300+ Cloudflare locations worldwide<br>
 ⚡ <strong>High Performance</strong> - Sub-200ms latency in most regions<br>
