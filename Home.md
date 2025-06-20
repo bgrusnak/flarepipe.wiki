@@ -1,55 +1,14 @@
 <html><head></head><body><h1>Welcome to FlarePipe Wiki</h1>
 <p>FlarePipe is a high-performance HTTP tunnel service built on Cloudflare Workers. It allows you to securely expose your local development servers to the internet through Cloudflare's global edge network.</p>
-<h2>🚀 Quick Links</h2>
+<h2>📚 Documentation</h2>
 <ul>
 <li><strong><a href="./getting-started">Getting Started</a></strong> - Set up FlarePipe in minutes</li>
 <li><strong><a href="./installation">Installation Guide</a></strong> - Deploy server and install client</li>
 <li><strong><a href="./configuration">Configuration</a></strong> - Complete configuration reference</li>
 <li><strong><a href="./troubleshooting">Troubleshooting</a></strong> - Common issues and solutions</li>
-</ul>
-<h2>📚 Documentation Sections</h2>
-<h3>For Beginners</h3>
-<ul>
-<li><a href="./what-is-flarepipe">What is FlarePipe?</a></li>
-<li><a href="./how-it-works">How It Works</a></li>
-<li><a href="./getting-started">Getting Started</a></li>
-<li><a href="./first-tunnel">First Tunnel</a></li>
-</ul>
-<h3>Installation &amp; Setup</h3>
-<ul>
-<li><a href="./server-deployment">Server Deployment</a></li>
-<li><a href="./client-installation">Client Installation</a></li>
-<li><a href="./environment-setup">Environment Setup</a></li>
-<li><a href="./authentication">Authentication</a></li>
-</ul>
-<h3>Configuration</h3>
-<ul>
-<li><a href="./server-configuration">Server Configuration</a></li>
-<li><a href="./client-configuration">Client Configuration</a></li>
-<li><a href="./forward-rules">Forward Rules</a></li>
-<li><a href="./path-routing">Path Routing</a></li>
-<li><a href="./environment-variables">Environment Variables</a></li>
-</ul>
-<h3>Usage Examples</h3>
-<ul>
-<li><a href="./examples-web-dev">Web Development</a></li>
-<li><a href="./examples-api-testing">API Testing</a></li>
-<li><a href="./examples-microservices">Microservices</a></li>
-<li><a href="./examples-team-collaboration">Team Collaboration</a></li>
-<li><a href="./examples-iot">IoT &amp; Edge Computing</a></li>
-</ul>
-<h3>Advanced Topics</h3>
-<ul>
-<li><a href="./performance">Performance Optimization</a></li>
-<li><a href="./security">Security Best Practices</a></li>
-<li><a href="./monitoring">Monitoring &amp; Logging</a></li>
-<li><a href="./high-availability">High Availability</a></li>
-<li><a href="./custom-domains">Custom Domains</a></li>
-</ul>
-<h3>Reference</h3>
-<ul>
 <li><a href="./cli-reference">CLI Reference</a></li>
-<li><a href="./api-reference">API Reference</a></li>
+ 
+ 
 <li><a href="./config-file-format">Configuration File Format</a></li>
 <li><a href="./error-codes">Error Codes</a></li>
 <li><a href="./architecture">Architecture</a></li>
