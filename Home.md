@@ -6,8 +6,8 @@
 <li><strong><a href="./installation">Installation Guide</a></strong> - Deploy server and install client</li>
 <li><strong><a href="./configuration">Configuration</a></strong> - Complete configuration reference</li>
 <li><strong><a href="./troubleshooting">Troubleshooting</a></strong> - Common issues and solutions</li>
-<li><strong><a href="./cli-reference">CLI Reference</a><strong></li>
-<li><strong><a href="./config-file-format">Configuration File Format</a><strong></li>
+<li><strong><a href="./cli-reference">CLI Reference</a><strong> - Full command line interface</li>
+<li><strong><a href="./config-file-format">Configuration File Format</a><strong> - How to use the config instead of the cli parameters</li>
  
 <h2>🌟 Key Features</h2>
 <p>✨ <strong>Global Edge Network</strong> - Deployed to 300+ Cloudflare locations worldwide<br>
