@@ -3,7 +3,7 @@
 <h2>📚 Documentation</h2>
 <ul>
 <li><strong><a href="./Getting-Started-with-FlarePipe">Getting Started</a></strong> - Set up FlarePipe in minutes</li>
-<li><strong><a href="./installation">Installation Guide</a></strong> - Deploy server and install client</li>
+<li><strong><a href="./Installation-Guide">Installation Guide</a></strong> - Deploy server and install client</li>
 <li><strong><a href="./configuration">Configuration</a></strong> - Complete configuration reference</li>
 <li><strong><a href="./troubleshooting">Troubleshooting</a></strong> - Common issues and solutions</li>
 <li><strong><a href="./CLI-Reference">CLI Reference</a></strong> - Full command line interface</li>
@@ -40,6 +40,6 @@ File uploads | ✅ 10MB | ✅ Yes | ⚠️ Limited
 <p><strong>Next Steps:</strong></p>
 <ul>
 <li>New to FlarePipe? Start with <a href="./Getting-Started-with-FlarePipe">Getting Started</a></li>
-<li>Ready to deploy? Check out <a href="./installation">Installation Guide</a></li>
+<li>Ready to deploy? Check out <a href="./Installation-Guide">Installation Guide</a></li>
 <li>Need help? Visit <a href="./troubleshooting">Troubleshooting</a></li>
 </ul></body></html>
