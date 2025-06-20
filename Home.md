@@ -7,7 +7,7 @@
 <li><strong><a href="./Configuration-Reference">Configuration</a></strong> - Complete configuration reference</li>
 <li><strong><a href="./Troubleshooting-Guide">Troubleshooting</a></strong> - Common issues and solutions</li>
 <li><strong><a href="./CLI-Reference">CLI Reference</a></strong> - Full command line interface</li>
-<li><strong><a href="./config-file-format">Configuration File Format</a></strong> - How to use the config instead of the cli parameters</li>
+<li><strong><a href="./Configuration-file-format">Configuration File Format</a></strong> - How to use the config instead of the cli parameters</li>
  
 <h2>🌟 Key Features</h2>
 <p>✨ <strong>Global Edge Network</strong> - Deployed to 300+ Cloudflare locations worldwide<br>
