@@ -1,5 +1,3 @@
-# Getting Started with FlarePipe
-
 This guide will help you set up FlarePipe and create your first HTTP tunnel in under 10 minutes.
 
 ## Prerequisites
